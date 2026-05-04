@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import CSS3DHero from "@/components/CSS3DHero";
+import Interactive3DCanvas from "@/components/Interactive3DCanvas";
 
 const TITLES = [
   "AI & Data Science Student",
@@ -41,8 +41,10 @@ export default function HeroSection({ scrollProgress }: HeroSectionProps) {
       className="relative h-screen flex items-center justify-center overflow-hidden"
       style={{ opacity }}
     >
-      <div className="absolute inset-0 z-0"><CSS3DHero /></div>
-      <div className="absolute inset-0 grid-bg opacity-25 z-0 pointer-events-none" />
+      <div className="absolute inset-0 z-0 pointer-events-auto">
+        <Interactive3DCanvas count={300} variant="stars" />
+      </div>
+      <div className="absolute inset-0 grid-bg opacity-15 z-0 pointer-events-none" />
 
       <div className="relative z-10 text-center px-6 max-w-5xl mx-auto pointer-events-none">
         {/* Eyebrow */}

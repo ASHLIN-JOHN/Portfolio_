@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import Interactive3DCanvas from "@/components/Interactive3DCanvas";
 
 function AnimatedComputer({ openProgress }: { openProgress: number }) {
   return (
@@ -164,7 +165,10 @@ export default function ComputerSection() {
 
   return (
     <section ref={sectionRef} id="computer" className="relative py-32 px-6 overflow-hidden">
-      <div className="absolute inset-0 grid-bg opacity-10" />
+      <div className="absolute inset-0 z-0 pointer-events-auto">
+        <Interactive3DCanvas count={180} variant="circuit" />
+      </div>
+      <div className="absolute inset-0 bg-black/60 z-0 pointer-events-none" />
 
       <div className="relative max-w-6xl mx-auto">
         {/* Section label */}
