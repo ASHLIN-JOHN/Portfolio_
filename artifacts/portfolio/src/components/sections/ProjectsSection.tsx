@@ -1,3 +1,5 @@
+import Interactive3DCanvas from "@/components/Interactive3DCanvas";
+
 const PROJECTS = [
   {
     id: "01",
@@ -36,9 +38,14 @@ const PROJECTS = [
 export default function ProjectsSection() {
   return (
     <section id="projects" className="relative py-32 px-6 overflow-hidden">
-      <div className="absolute inset-0 grid-bg opacity-10" />
+      {/* Star background */}
+      <div className="absolute inset-0 z-0">
+        <Interactive3DCanvas count={220} variant="stars" starScale={0.45} opacityScale={0.35} />
+      </div>
+      <div className="absolute inset-0 bg-black/45 z-0 pointer-events-none" />
 
-      <div className="relative max-w-6xl mx-auto">
+      {/* All content above the stars */}
+      <div className="relative z-10 max-w-6xl mx-auto">
         <div className="flex items-center gap-4 mb-16 reveal">
           <span className="text-xs font-mono tracking-widest uppercase" style={{ color: "#666" }}>03</span>
           <div className="h-px flex-1 max-w-12 bg-gray-800" />
@@ -57,14 +64,21 @@ export default function ProjectsSection() {
             <div
               key={project.id}
               className={`group relative rounded-2xl p-8 border transition-all duration-500 cursor-pointer gradient-border reveal ${
-                project.highlight ? "bg-card border-gray-700 hover:border-gray-500" : "bg-black border-gray-800 hover:border-gray-700"
+                project.highlight
+                  ? "bg-black/70 border-gray-700 hover:border-gray-500"
+                  : "bg-black/60 border-gray-800 hover:border-gray-700"
               }`}
-              style={{ transitionDelay: `${i * 0.1}s` }}
+              style={{
+                transitionDelay: `${i * 0.1}s`,
+                backdropFilter: "blur(6px)",
+              }}
             >
               <div className="flex items-start justify-between mb-6">
                 <span className="text-xs font-mono" style={{ color: "#555" }}>{project.id}</span>
                 {project.highlight && (
-                  <span className="text-xs font-mono border border-gray-700 rounded-full px-3 py-1" style={{ color: "#888" }}>Featured</span>
+                  <span className="text-xs font-mono border border-gray-700 rounded-full px-3 py-1" style={{ color: "#888" }}>
+                    Featured
+                  </span>
                 )}
               </div>
 
@@ -76,15 +90,20 @@ export default function ProjectsSection() {
 
               <div className="flex flex-wrap gap-2">
                 {project.tags.map((tag) => (
-                  <span key={tag} className="text-xs font-mono bg-gray-900 px-3 py-1 rounded-full border border-gray-800"
-                    style={{ color: "#888888" }}>
+                  <span
+                    key={tag}
+                    className="text-xs font-mono bg-gray-900/80 px-3 py-1 rounded-full border border-gray-800"
+                    style={{ color: "#888888" }}
+                  >
                     {tag}
                   </span>
                 ))}
               </div>
 
-              <div className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
-                style={{ background: "radial-gradient(circle at 50% 0%, rgba(255,255,255,0.02) 0%, transparent 70%)" }} />
+              <div
+                className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
+                style={{ background: "radial-gradient(circle at 50% 0%, rgba(255,255,255,0.03) 0%, transparent 70%)" }}
+              />
             </div>
           ))}
         </div>

@@ -15,11 +15,15 @@ interface Point3D {
 interface Interactive3DCanvasProps {
   count?: number;
   variant?: "stars" | "circuit";
+  starScale?: number;   // multiplier for star size (default 1)
+  opacityScale?: number; // multiplier for opacity (default 1)
 }
 
 export default function Interactive3DCanvas({
   count = 320,
   variant = "stars",
+  starScale = 1,
+  opacityScale = 1,
 }: Interactive3DCanvasProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
@@ -56,8 +60,8 @@ export default function Interactive3DCanvas({
       return {
         x, y, z,
         baseX: x, baseY: y, baseZ: z,
-        size: Math.random() * 2.2 + 0.5,
-        opacity: Math.random() * 0.6 + 0.4,
+        size: (Math.random() * 1.0 + 0.3) * starScale,
+        opacity: (Math.random() * 0.4 + 0.2) * opacityScale,
         color: Math.random() > 0.85 ? "#88bbff" : Math.random() > 0.7 ? "#aaddff" : "#ffffff",
       };
     });
@@ -169,8 +173,8 @@ export default function Interactive3DCanvas({
         const { sx, sy, scale, depth } = proj;
         if (sx < -50 || sx > W + 50 || sy < -50 || sy > H + 50) return;
 
-        const r = p.size * scale * 1.8;
-        const a = Math.min(1, p.opacity * scale * 2.5);
+        const r = p.size * scale * 1.4;
+        const a = Math.min(1, p.opacity * scale * 2.0);
 
         if (variant === "circuit") {
           // Square nodes
@@ -190,12 +194,12 @@ export default function Interactive3DCanvas({
           ctx.arc(sx, sy, Math.max(0.4, r), 0, Math.PI * 2);
           ctx.fillStyle = `${p.color}${Math.round(a * 255).toString(16).padStart(2, "0")}`;
           ctx.fill();
-          // Glow for bright stars
-          if (r > 1.5) {
+          // Glow only for largest stars
+          if (r > 0.9) {
             ctx.beginPath();
-            ctx.arc(sx, sy, r * 3, 0, Math.PI * 2);
-            const grad = ctx.createRadialGradient(sx, sy, 0, sx, sy, r * 3);
-            grad.addColorStop(0, `rgba(200,230,255,${a * 0.25})`);
+            ctx.arc(sx, sy, r * 2.5, 0, Math.PI * 2);
+            const grad = ctx.createRadialGradient(sx, sy, 0, sx, sy, r * 2.5);
+            grad.addColorStop(0, `rgba(200,230,255,${a * 0.15})`);
             grad.addColorStop(1, "rgba(200,230,255,0)");
             ctx.fillStyle = grad;
             ctx.fill();
