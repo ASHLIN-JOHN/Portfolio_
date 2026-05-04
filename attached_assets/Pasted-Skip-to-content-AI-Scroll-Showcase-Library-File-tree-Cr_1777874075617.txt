@@ -1,0 +1,134 @@
+Skip to content
+
+AI
+
+Scroll Showcase
+
+
+
+
+
+Library
+
+File tree
+Create apps, documents, images, and more with the agent
+
+Pasted-Details-Address-Chennai-India-Phone-91-6381698004-Email_1777874036293.txt
+create an 3d website for portfolio with more animations while scrolling with more objects and a computer parts opening and showiong thier circuits inside the coumpter an background whe nscrolling like than do more in the portfoli the information of the student are
+
+Just now
+
+Planning 3D portfolio website development (4 seconds)
+I'll build a stunning 3D portfolio for Ashlin John J — featuring scroll-triggered animations, exploding computer parts revealing circuits, particle fields, and rich motion throughout. Let me get started.
+
+
+Creating checkpoint
+
+Scroll to latest
+create an 3d website for portfolio with more animations while scrolling with more objects and a computer parts opening and showiong thier circuits inside the coumpter an background whe nscrolling like than do more in the portfoli the information of the student are
+
+
+Economy
+
+
+Scroll Showcase - Replit
+
+Pasted-Details-Address-Chennai-India-Phone-91-6381698004-Email_1777874036293.txt
+Details
+Address
+Chennai
+India
+Phone
++91 6381698004
+Email
+ashlinjohnj@gmail.com
+Links
+Linked-In
+Leet Code
+Skill Rack
+Behance
+My-Site
+Skills
+Artificial Intelligence
+Machine Learning
+Data Science
+N8N WorkFlow
+Java
+C, C++
+Python
+Lua
+Full Stack Development
+(Beginner)
+Game Development
+Ethical Hacking
+Figma
+Graphic Designing
+Ashlin John J
+Student
+Profile
+B.Tech student in Artificial Intelligence and Data Science with strong skills in Python, Java,
+C, C++, and Al development. Experienced in building practical Al systems, automation tools,
+and game development. Fast learner, adaptable, and motivated to contribute to high-impact
+engineering work.
+Education
+B.Tech Artificial Intelligence and Data Science
+St.Joseph's Institute of Technology, Chennai
+Courses
+Machine Learning, Infosys Spring Board
+Oct 2025 — Nov 2025
+Artificial Intelligence, Infosys Spring Board
+Sept 2025 — Oct 2025
+Graphic Designing, Image Creative Education, Adyar
+Sept 2021 — Jun 2023
+Projects
+ELabs(Circuit Simulation Al)
+ELabs is a virtual electronics and circuit development platform for designing, simulating,
+and testing electronic systems. It provides an integrated environment for circuit analysis,
+prototyping, and validation without physical hardware.
+Note Book Generating Al
+Built an Al-driven tool capable of generating comprehensive learning books from a single
+prompt, enabling quick and personalized course material creation. The system leverages
+NLP to structure content into chapters with explanations and examples, ensuring clarity,
+adaptability, and relevance across multiple subjects. This project enhances accessibility and
+reduces manual effort in developing educational resources, making learning more efficient
+and scalable.
+Adobe Photoshop
+Adobe Illustrator
+Adobe InDesign
+Adobe Premiere Pro
+Mathematics
+Organising Programmes
+Languages
+English
+eee @
+Tamil
+e@o@eee@ @
+Hobbies
+Culinary
+Cooking
+Designing
+Craft Works
+Gaming
+Smart Attendance System
+Smart Attendance System is a simple yet powerful attendance automation tool that uses
+Haarcascade Classifier for real-time face detection and automatically marks attendance in
+an Excel sheet. Designed for classrooms, offices, and training environments, this system
+reduces manual work and improves accuracy in attendance tracking.
+Roblox Game Development
+Zoro Swordsman, round-based multiplayer PvP game on the Roblox platform. Engineered
+the full game loop in Lua, scripting server-side logic for combat mechanics, round timing,
+and win conditions. Independently designed and modeled all 3D assets, including the castle
+environment and weapons, using Blender to create a unique low-poly art style.
+Internships
+Graphic Designer Intern, Inamigos Foundation
+May 2025 — Jun 2025 Chennai
+Designed logos, posters, and social media creatives aligned with brand guidelines.
+Used tools like Photoshop, Illustrator, and Canva to deliver professional visuals.
+Collaborated with teams to ensure timely delivery of high-quality design assets.
+Al & Software Intern, Codagam Software Labs Private Limited
+Nov 2025 — Dec 2026 Chennai
+Worked as an Al/Software Intern at Codagam Private Limited, focusing on full-stack
+development with Next.js, Docker, n8n workflows, and WhatsApp API integration.
+Developed an Al system to classify WhatsApp messages using voice, image, and text inputs.
+Gained strong hands-on experience in building, containerizing, and deploying Al-driven
+automation solutions.
