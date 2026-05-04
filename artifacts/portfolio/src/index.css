@@ -79,11 +79,32 @@
 
 /* Glowing text utility */
 .glow-white {
-  text-shadow: 0 0 20px rgba(255,255,255,0.3), 0 0 40px rgba(255,255,255,0.1);
+  text-shadow: 0 0 20px rgba(255,255,255,0.4), 0 0 50px rgba(255,255,255,0.15);
 }
 
 .glow-subtle {
-  text-shadow: 0 0 30px rgba(255,255,255,0.15);
+  text-shadow: 0 0 30px rgba(255,255,255,0.2), 0 0 60px rgba(255,255,255,0.08);
+}
+
+/* Apply soft glow to all grey/muted text for readability */
+.text-gray-300 {
+  text-shadow: 0 0 10px rgba(255,255,255,0.25), 0 0 24px rgba(255,255,255,0.1);
+}
+
+.text-gray-400 {
+  text-shadow: 0 0 12px rgba(255,255,255,0.28), 0 0 30px rgba(255,255,255,0.12);
+}
+
+.text-gray-500 {
+  text-shadow: 0 0 14px rgba(255,255,255,0.30), 0 0 35px rgba(255,255,255,0.14);
+}
+
+.text-gray-600 {
+  text-shadow: 0 0 16px rgba(255,255,255,0.32), 0 0 40px rgba(255,255,255,0.15);
+}
+
+.text-white {
+  text-shadow: 0 0 16px rgba(255,255,255,0.30), 0 0 40px rgba(255,255,255,0.12);
 }
 
 /* Circuit line animation */
