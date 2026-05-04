@@ -41,37 +41,31 @@ export default function HeroSection({ scrollProgress }: HeroSectionProps) {
       className="relative h-screen flex items-center justify-center overflow-hidden"
       style={{ opacity }}
     >
-      {/* CSS 3D Background */}
-      <div className="absolute inset-0 z-0">
-        <CSS3DHero />
-      </div>
-
-      {/* Grid overlay */}
+      <div className="absolute inset-0 z-0"><CSS3DHero /></div>
       <div className="absolute inset-0 grid-bg opacity-25 z-0 pointer-events-none" />
 
-      {/* Content */}
       <div className="relative z-10 text-center px-6 max-w-5xl mx-auto pointer-events-none">
-        {/* Eyebrow label */}
+        {/* Eyebrow */}
         <div className="flex items-center justify-center gap-4 mb-8 animate-fade-up">
-          <div className="h-px w-16 bg-gradient-to-r from-transparent to-gray-600" />
-          <span className="text-xs tracking-[0.35em] text-gray-500 uppercase font-mono">
+          <div className="h-px w-16 bg-gradient-to-r from-transparent to-gray-500" />
+          <span className="text-xs tracking-[0.35em] uppercase font-mono" style={{ color: "#aaaaaa" }}>
             Portfolio · 2025
           </span>
-          <div className="h-px w-16 bg-gradient-to-l from-transparent to-gray-600" />
+          <div className="h-px w-16 bg-gradient-to-l from-transparent to-gray-500" />
         </div>
 
         {/* Name */}
         <h1 className="text-7xl md:text-9xl font-black tracking-tight leading-none mb-6 glow-white">
           <span className="text-white">Ashlin</span>
           <br />
-          <span className="text-gray-500">John J</span>
+          <span style={{ color: "#c0c0c0", textShadow: "0 0 30px rgba(255,255,255,0.25), 0 0 60px rgba(255,255,255,0.1)" }}>John J</span>
         </h1>
 
         {/* Typing subtitle */}
         <div className="h-12 flex items-center justify-center mb-10">
-          <span className="text-xl md:text-2xl text-gray-500 font-mono tracking-wide">
+          <span className="text-xl md:text-2xl font-mono tracking-wide" style={{ color: "#b0b0b0", textShadow: "0 0 16px rgba(255,255,255,0.2)" }}>
             {displayed}
-            <span className="animate-blink text-gray-400 ml-0.5">|</span>
+            <span className="animate-blink ml-0.5" style={{ color: "#cccccc" }}>|</span>
           </span>
         </div>
 
@@ -80,7 +74,8 @@ export default function HeroSection({ scrollProgress }: HeroSectionProps) {
           {["AI Developer", "Python", "Game Dev", "Figma", "ML Engineer", "Graphic Design"].map((tag) => (
             <span
               key={tag}
-              className="px-4 py-1.5 text-xs tracking-widest uppercase text-gray-600 border border-gray-800 rounded-full font-mono backdrop-blur-sm hover:border-gray-600 hover:text-gray-300 transition-all duration-300"
+              className="px-4 py-1.5 text-xs tracking-widest uppercase font-mono border border-gray-700 rounded-full backdrop-blur-sm"
+              style={{ color: "#999999", transition: "all 0.3s" }}
             >
               {tag}
             </span>
@@ -89,19 +84,15 @@ export default function HeroSection({ scrollProgress }: HeroSectionProps) {
 
         {/* Scroll hint */}
         <div className="flex flex-col items-center gap-2">
-          <span className="text-[10px] text-gray-700 tracking-[0.3em] uppercase font-mono">Scroll to explore</span>
-          <div className="w-px h-14 bg-gradient-to-b from-gray-700 to-transparent" style={{ animation: "float-y 2s ease-in-out infinite" }} />
+          <span className="text-[10px] tracking-[0.3em] uppercase font-mono" style={{ color: "#777777" }}>Scroll to explore</span>
+          <div className="w-px h-14 bg-gradient-to-b from-gray-600 to-transparent" style={{ animation: "float-y 2s ease-in-out infinite" }} />
         </div>
       </div>
 
       {/* Corner brackets */}
-      {[
-        "top-8 left-8 border-t border-l",
-        "top-8 right-8 border-t border-r",
-        "bottom-8 left-8 border-b border-l",
-        "bottom-8 right-8 border-b border-r",
-      ].map((cls, i) => (
-        <div key={i} className={`absolute ${cls} border-gray-800 w-8 h-8 z-10 pointer-events-none`} />
+      {["top-8 left-8 border-t border-l", "top-8 right-8 border-t border-r",
+        "bottom-8 left-8 border-b border-l", "bottom-8 right-8 border-b border-r"].map((cls, i) => (
+        <div key={i} className={`absolute ${cls} border-gray-700 w-8 h-8 z-10 pointer-events-none`} />
       ))}
     </section>
   );

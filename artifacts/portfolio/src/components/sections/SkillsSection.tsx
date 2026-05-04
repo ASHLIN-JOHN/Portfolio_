@@ -13,7 +13,7 @@ const SKILL_CATEGORIES = [
   },
   {
     category: "Programming",
-    color: "#aaaaaa",
+    color: "#cccccc",
     skills: [
       { name: "Python", level: 92 },
       { name: "Java", level: 82 },
@@ -23,7 +23,7 @@ const SKILL_CATEGORIES = [
   },
   {
     category: "Design & Dev",
-    color: "#888888",
+    color: "#aaaaaa",
     skills: [
       { name: "Figma", level: 85 },
       { name: "Graphic Designing", level: 88 },
@@ -33,7 +33,7 @@ const SKILL_CATEGORIES = [
   },
   {
     category: "Creative Tools",
-    color: "#666666",
+    color: "#888888",
     skills: [
       { name: "Adobe Photoshop", level: 85 },
       { name: "Adobe Illustrator", level: 80 },
@@ -44,25 +44,22 @@ const SKILL_CATEGORIES = [
 ];
 
 function SkillBar({ name, level, color, visible }: {
-  name: string;
-  level: number;
-  color: string;
-  visible: boolean;
+  name: string; level: number; color: string; visible: boolean;
 }) {
   return (
-    <div className="mb-4">
-      <div className="flex justify-between text-xs text-gray-500 font-mono mb-1.5">
-        <span className="text-gray-300">{name}</span>
-        <span>{level}%</span>
+    <div className="mb-5">
+      <div className="flex justify-between text-xs font-mono mb-2">
+        <span style={{ color: "#d0d0d0" }}>{name}</span>
+        <span style={{ color: "#888" }}>{level}%</span>
       </div>
-      <div className="h-px bg-gray-900 relative overflow-hidden">
+      <div className="h-px bg-gray-800 relative overflow-hidden">
         <div
-          className="h-full bg-white transition-all ease-out"
+          className="h-full transition-all ease-out"
           style={{
             width: visible ? `${level}%` : "0%",
             transitionDuration: "1.2s",
             transitionDelay: "0.2s",
-            background: `linear-gradient(90deg, ${color}88, ${color})`,
+            background: `linear-gradient(90deg, ${color}66, ${color})`,
           }}
         />
       </div>
@@ -75,12 +72,9 @@ export default function SkillsSection() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) setVisible(true);
-      },
-      { threshold: 0.1 }
-    );
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) setVisible(true);
+    }, { threshold: 0.1 });
     if (ref.current) observer.observe(ref.current);
     return () => observer.disconnect();
   }, []);
@@ -88,20 +82,18 @@ export default function SkillsSection() {
   return (
     <section id="skills" className="relative py-32 px-6" ref={ref}>
       <div className="absolute inset-0 grid-bg opacity-10" />
-
       <div className="relative max-w-6xl mx-auto">
-        {/* Section label */}
+
         <div className="flex items-center gap-4 mb-16 reveal">
-          <span className="text-xs font-mono text-gray-600 tracking-widest uppercase">02</span>
+          <span className="text-xs font-mono tracking-widest uppercase" style={{ color: "#666" }}>02</span>
           <div className="h-px flex-1 max-w-12 bg-gray-800" />
-          <span className="text-xs font-mono text-gray-500 tracking-widest uppercase">Skills</span>
+          <span className="text-xs font-mono tracking-widest uppercase" style={{ color: "#888" }}>Skills</span>
         </div>
 
         <h2 className="text-4xl md:text-5xl font-black text-white mb-4 reveal">
-          Technical
-          <span className="text-gray-600"> Arsenal</span>
+          Technical <span style={{ color: "#777777" }}>Arsenal</span>
         </h2>
-        <p className="text-gray-500 mb-16 max-w-xl reveal">
+        <p className="mb-16 max-w-xl reveal" style={{ color: "#a0a0a0" }}>
           A diverse set of skills spanning AI, programming, design, and beyond.
         </p>
 
@@ -110,9 +102,7 @@ export default function SkillsSection() {
             <div key={category} className="reveal" style={{ transitionDelay: `${catIdx * 0.1}s` }}>
               <div className="flex items-center gap-3 mb-6">
                 <div className="w-2 h-2 rounded-full" style={{ background: color }} />
-                <h3 className="text-sm font-mono text-gray-400 uppercase tracking-widest">
-                  {category}
-                </h3>
+                <h3 className="text-sm font-mono uppercase tracking-widest" style={{ color: "#aaaaaa" }}>{category}</h3>
               </div>
               {skills.map((skill) => (
                 <SkillBar key={skill.name} {...skill} color={color} visible={visible} />
@@ -121,25 +111,14 @@ export default function SkillsSection() {
           ))}
         </div>
 
-        {/* Extra skills tags */}
         <div className="mt-16 reveal">
-          <p className="text-xs font-mono text-gray-600 uppercase tracking-widest mb-6">Also proficient in</p>
+          <p className="text-xs font-mono uppercase tracking-widest mb-6" style={{ color: "#666" }}>Also proficient in</p>
           <div className="flex flex-wrap gap-3">
-            {[
-              "Ethical Hacking",
-              "Canva",
-              "Blender",
-              "Docker",
-              "Next.js",
-              "WhatsApp API",
-              "Face Recognition",
-              "NLP",
-              "OpenCV",
-            ].map((tag) => (
-              <span
-                key={tag}
-                className="px-4 py-2 text-xs font-mono text-gray-500 border border-gray-800 rounded-full hover:border-gray-600 hover:text-gray-300 transition-colors cursor-default"
-              >
+            {["Ethical Hacking", "Canva", "Blender", "Docker", "Next.js", "WhatsApp API",
+              "Face Recognition", "NLP", "OpenCV"].map((tag) => (
+              <span key={tag}
+                className="px-4 py-2 text-xs font-mono border border-gray-700 rounded-full cursor-default"
+                style={{ color: "#999999" }}>
                 {tag}
               </span>
             ))}
